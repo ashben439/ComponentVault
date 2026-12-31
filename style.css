@@ -38,7 +38,7 @@ body{
 font-size:58px;
 line-height:1.2;
 max-width:800px;
-margin-bottom:20px;
+margin-bottom:15px;
 font-weight:700;
 color: #ffffff;
 }
@@ -46,7 +46,7 @@ color: #ffffff;
     color:beige;
     font-size:20px;
     max-width:650px;
-    margin-top:0px;
+    margin-bottom:25px;
     line-height:1.7;
 }
 .betten{
@@ -186,4 +186,42 @@ color: #ffffff;
 .sixth p{
      font-size:15px;
     line-height:1.6; 
+}
+.dove{
+    background-color: #191919;
+    border:1px solid #302344;
+    border-radius:14px;
+    padding: 25px 35px;
+    width:100%;
+    font-size:15px;
+    box-sizing:border-box;
+    display:flex;
+    gap:30px;
+    align-items:center;
+    max-width:1100px;
+    margin:20px 0;
+}
+.dove h2{
+    font-size:25px;
+    color:#c69aff;
+    margin-top:5px;
+    margin-bottom:22px;
+    padding-bottom:15px;
+    border-bottom:1px solid  #c69aff;
+}
+.dove p{
+    font-size:17px;
+    color: white;
+line-height:1.5;
+padding:9px 0;
+margin:0;
+border-bottom:1px solid #292929;
+}
+.specs{
+    display:grid;
+    column-gap:35px;
+}
+.navigat{
+    text-decoration:none;
+    color:white;
 }
